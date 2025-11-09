@@ -1,0 +1,212 @@
+[
+    {
+        "day": 1,
+        "media_type": "image",
+        "posting_time": "afternoon",
+        "post_length": 1000.0,
+        "estimated_impressions": 131544.0
+    },
+    {
+        "day": 2,
+        "media_type": "image",
+        "posting_time": "evening",
+        "post_length": 15000.0,
+        "estimated_impressions": 292558.0
+    },
+    {
+        "day": 3,
+        "media_type": "image",
+        "posting_time": "evening",
+        "post_length": 250.0,
+        "estimated_impressions": 180660.0
+    },
+    {
+        "day": 4,
+        "media_type": "image",
+        "posting_time": "evening",
+        "post_length": 10000.0,
+        "estimated_impressions": 303048.0
+    },
+    {
+        "day": 5,
+        "media_type": "video",
+        "posting_time": "evening",
+        "post_length": 500.0,
+        "estimated_impressions": 144838.0
+    },
+    {
+        "day": 6,
+        "media_type": "image",
+        "posting_time": "morning",
+        "post_length": 500.0,
+        "estimated_impressions": 156048.0
+    },
+    {
+        "day": 7,
+        "media_type": "image",
+        "posting_time": "evening",
+        "post_length": 5000.0,
+        "estimated_impressions": 238284.0
+    },
+    {
+        "day": 8,
+        "media_type": "image",
+        "posting_time": "afternoon",
+        "post_length": 1000.0,
+        "estimated_impressions": 131544.0
+    },
+    {
+        "day": 9,
+        "media_type": "image",
+        "posting_time": "evening",
+        "post_length": 15000.0,
+        "estimated_impressions": 292558.0
+    },
+    {
+        "day": 10,
+        "media_type": "image",
+        "posting_time": "evening",
+        "post_length": 250.0,
+        "estimated_impressions": 180660.0
+    },
+    {
+        "day": 11,
+        "media_type": "image",
+        "posting_time": "evening",
+        "post_length": 10000.0,
+        "estimated_impressions": 303048.0
+    },
+    {
+        "day": 12,
+        "media_type": "video",
+        "posting_time": "evening",
+        "post_length": 500.0,
+        "estimated_impressions": 144838.0
+    },
+    {
+        "day": 13,
+        "media_type": "image",
+        "posting_time": "morning",
+        "post_length": 500.0,
+        "estimated_impressions": 156048.0
+    },
+    {
+        "day": 14,
+        "media_type": "image",
+        "posting_time": "evening",
+        "post_length": 5000.0,
+        "estimated_impressions": 238284.0
+    },
+    {
+        "day": 15,
+        "media_type": "image",
+        "posting_time": "afternoon",
+        "post_length": 1000.0,
+        "estimated_impressions": 131544.0
+    },
+    {
+        "day": 16,
+        "media_type": "image",
+        "posting_time": "evening",
+        "post_length": 15000.0,
+        "estimated_impressions": 292558.0
+    },
+    {
+        "day": 17,
+        "media_type": "image",
+        "posting_time": "evening",
+        "post_length": 250.0,
+        "estimated_impressions": 180660.0
+    },
+    {
+        "day": 18,
+        "media_type": "image",
+        "posting_time": "evening",
+        "post_length": 10000.0,
+        "estimated_impressions": 303048.0
+    },
+    {
+        "day": 19,
+        "media_type": "video",
+        "posting_time": "evening",
+        "post_length": 500.0,
+        "estimated_impressions": 144838.0
+    },
+    {
+        "day": 20,
+        "media_type": "image",
+        "posting_time": "morning",
+        "post_length": 500.0,
+        "estimated_impressions": 156048.0
+    },
+    {
+        "day": 21,
+        "media_type": "image",
+        "posting_time": "evening",
+        "post_length": 5000.0,
+        "estimated_impressions": 238284.0
+    },
+    {
+        "day": 22,
+        "media_type": "image",
+        "posting_time": "afternoon",
+        "post_length": 1000.0,
+        "estimated_impressions": 131544.0
+    },
+    {
+        "day": 23,
+        "media_type": "image",
+        "posting_time": "evening",
+        "post_length": 15000.0,
+        "estimated_impressions": 292558.0
+    },
+    {
+        "day": 24,
+        "media_type": "image",
+        "posting_time": "evening",
+        "post_length": 250.0,
+        "estimated_impressions": 180660.0
+    },
+    {
+        "day": 25,
+        "media_type": "image",
+        "posting_time": "evening",
+        "post_length": 10000.0,
+        "estimated_impressions": 303048.0
+    },
+    {
+        "day": 26,
+        "media_type": "video",
+        "posting_time": "evening",
+        "post_length": 500.0,
+        "estimated_impressions": 144838.0
+    },
+    {
+        "day": 27,
+        "media_type": "image",
+        "posting_time": "morning",
+        "post_length": 500.0,
+        "estimated_impressions": 156048.0
+    },
+    {
+        "day": 28,
+        "media_type": "image",
+        "posting_time": "evening",
+        "post_length": 5000.0,
+        "estimated_impressions": 238284.0
+    },
+    {
+        "day": 29,
+        "media_type": "image",
+        "posting_time": "afternoon",
+        "post_length": 1000.0,
+        "estimated_impressions": 131544.0
+    },
+    {
+        "day": 30,
+        "media_type": "image",
+        "posting_time": "evening",
+        "post_length": 15000.0,
+        "estimated_impressions": 292558.0
+    }
+]
